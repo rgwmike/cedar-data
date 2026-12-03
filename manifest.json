@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated": "2026-11-01",
+ "generated": "2026-12-01",
  "files": {
   "catalog.json": {
    "version": 10,
@@ -9,10 +9,10 @@
    "generated": "2026-10-19"
   },
   "sources.json": {
-   "version": 10,
-   "sha256": "32136c70802c29c51aa6c3db1bc5346a3fcd4b3525b723e853f37f44f2949587",
-   "bytes": 488731,
-   "generated": "2026-11-01"
+   "version": 11,
+   "sha256": "198aba9829195aad2853ddced713dd254295520975eb8539f003b30e62b41669",
+   "bytes": 503610,
+   "generated": "2026-12-01"
   },
   "wanted.json": {
    "version": 8,
@@ -21,10 +21,10 @@
    "generated": "2026-10-19"
   },
   "prices.json": {
-   "version": 12,
-   "sha256": "e63a509403803b6a40e0f402a1f8dbaa2e560d55f3438e15fd101cfa7bf54f31",
-   "bytes": 276702,
-   "generated": "2026-11-01"
+   "version": 13,
+   "sha256": "6d163ec2629710983d83d0690a52ef07d787f11cae36dd02ae4f730f698cfb71",
+   "bytes": 274487,
+   "generated": "2026-12-01"
   }
  },
  "catalog": {

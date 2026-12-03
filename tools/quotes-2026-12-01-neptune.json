@@ -1,0 +1,268 @@
+[
+ {
+  "id": "E.P. Carrillo|Encore",
+  "store": "neptune",
+  "url": "https://www.neptunecigar.com/cigar/ep-carrillo-encore",
+  "fetched": "2026-12-01",
+  "vitolas": [],
+  "notes": "fetch failed: navigation only (line page truncated inside the brand mega-menu; the fetcher's converted text is ~97k chars and ends in the H–L brands, so the product table is unreachable). cut at 'H. Upmann'"
+ },
+ {
+  "id": "Foundation|Olmec",
+  "store": "neptune",
+  "url": "https://www.neptunecigar.com/cigar/foundation-olmec-maduro",
+  "fetched": "2026-12-01",
+  "vitolas": [],
+  "notes": "fetch failed: navigation only (line page truncated inside the brand mega-menu; the fetcher's converted text is ~97k chars and ends in the H–L brands, so the product table is unreachable). cut at 'Gurkha Year of the Snake'; page metadata shows a single product price 13.45 USD / instock, not attributable to a vitola — not recorded"
+ },
+ {
+  "id": "Arturo Fuente|OpusX Oro Oscuro",
+  "store": "neptune",
+  "url": "https://www.neptunecigar.com/cigar/arturo-fuente-opus-x",
+  "fetched": "2026-12-01",
+  "vitolas": [],
+  "notes": "fetch failed: navigation only (line page truncated inside the brand mega-menu; the fetcher's converted text is ~97k chars and ends in the H–L brands, so the product table is unreachable). shared OpusX line-page fetch; offsets 0, 60000 and 90000 all inside the brand menu (text ends at 'La Flor Dominicana Reserva Especial M'); the OXO sub-section was unreachable"
+ },
+ {
+  "id": "Davidoff|Winston Churchill The Late Hour",
+  "store": "neptune",
+  "url": "https://www.neptunecigar.com/cigar/davidoff-winston-churchill-late-hour",
+  "fetched": "2026-12-01",
+  "vitolas": [],
+  "notes": "fetch failed: navigation only (line page truncated inside the brand mega-menu; the fetcher's converted text is ~97k chars and ends in the H–L brands, so the product table is unreachable). cut at 'Gurkha Year of the Snake'; page metadata shows a single product price 27.20 USD / instock, not attributable to a vitola — not recorded"
+ },
+ {
+  "id": "My Father|Le Bijou 1922",
+  "store": "neptune",
+  "url": "https://www.neptunecigar.com/cigar/my-father-le-bijou-1922",
+  "fetched": "2026-12-01",
+  "vitolas": [],
+  "notes": "fetch failed: navigation only (line page truncated inside the brand mega-menu; the fetcher's converted text is ~97k chars and ends in the H–L brands, so the product table is unreachable). cut at 'H. Upmann The Banker Daytrader'"
+ },
+ {
+  "id": "My Father|The Judge",
+  "store": "neptune",
+  "url": "https://www.neptunecigar.com/cigar/my-father-the-judge",
+  "fetched": "2026-12-01",
+  "vitolas": [],
+  "notes": "fetch failed: navigation only (line page truncated inside the brand mega-menu; the fetcher's converted text is ~97k chars and ends in the H–L brands, so the product table is unreachable). cut at 'Gurkha Private Select Ron Abuelo'"
+ },
+ {
+  "id": "Ashton|VSG",
+  "store": "neptune",
+  "url": "https://www.neptunecigar.com/cigar/ashton-vsg",
+  "fetched": "2026-12-01",
+  "vitolas": [],
+  "notes": "fetch failed: navigation only (line page truncated inside the brand mega-menu; the fetcher's converted text is ~97k chars and ends in the H–L brands, so the product table is unreachable). cut at 'HVC'; page metadata shows a single product price 15.00 USD / instock, not attributable to a vitola — not recorded"
+ },
+ {
+  "id": "Drew Estate|Liga Privada No. 9",
+  "store": "neptune",
+  "url": "https://www.neptunecigar.com/cigar/liga-privada-no-9",
+  "fetched": "2026-12-01",
+  "vitolas": [],
+  "notes": "fetch failed: navigation only (line page truncated inside the brand mega-menu; the fetcher's converted text is ~97k chars and ends in the H–L brands, so the product table is unreachable). cut at 'Havana Q' (rendered at offset 0 last run; not today)"
+ },
+ {
+  "id": "Drew Estate|Liga Privada T52",
+  "store": "neptune",
+  "url": "https://www.neptunecigar.com/cigar/liga-privada-t52",
+  "fetched": "2026-12-01",
+  "vitolas": [],
+  "notes": "fetch failed: navigation only (line page truncated inside the brand mega-menu; the fetcher's converted text is ~97k chars and ends in the H–L brands, so the product table is unreachable). cut at 'Hav-A-Tampa Jewels Sweet'"
+ },
+ {
+  "id": "Plasencia|Reserva Original",
+  "store": "neptune",
+  "url": "https://www.neptunecigar.com/cigar/plasencia-reserva-original",
+  "fetched": "2026-12-01",
+  "vitolas": [],
+  "notes": "fetch failed: navigation only (line page truncated inside the brand mega-menu; the fetcher's converted text is ~97k chars and ends in the H–L brands, so the product table is unreachable). cut at 'Gurkha Ghost Connecticut'"
+ },
+ {
+  "id": "Dunbarton Tobacco & Trust|Mi Querida",
+  "store": "neptune",
+  "url": "https://www.neptunecigar.com/cigar/mi-querida",
+  "fetched": "2026-12-01",
+  "vitolas": [],
+  "notes": "fetch failed: navigation only (line page truncated inside the brand mega-menu; the fetcher's converted text is ~97k chars and ends in the H–L brands, so the product table is unreachable). cut at 'Hav-A-Tampa Jewels'"
+ },
+ {
+  "id": "Crux|Limitada",
+  "store": "neptune",
+  "url": "https://www.neptunecigar.com/cigars/crux-limitada-pb5",
+  "fetched": "2026-12-01",
+  "vitolas": [
+   {
+    "vitola": "PB5",
+    "size": "5.75 x 54",
+    "single": 15.7,
+    "fivePack": null,
+    "box": null,
+    "count": null,
+    "inStock": true
+   }
+  ],
+  "notes": "Line page skipped (navigation-only every run). Fallback per-vitola page rendered the product name 'Crux Limitada PB5 5\"3/4 * 54' and description; the only price was the page metadata product:price:amount 15.70 USD with availability 'instock' (same single as the last index) — recorded as the single; no 5-pack or box price visible. Store size is 5.75 x 54 (catalog lists PB5 as 5 x 50 — the catalog size looks wrong; recorded at the store size per the rules, flag for the coordinator). Gunner/Marblehead/Lancero not fetched."
+ },
+ {
+  "id": "Arturo Fuente|Don Carlos",
+  "store": "neptune",
+  "url": "https://www.neptunecigar.com/cigar/arturo-fuente-don-carlos",
+  "fetched": "2026-12-01",
+  "vitolas": [],
+  "notes": "fetch failed: navigation only (line page truncated inside the brand mega-menu; the fetcher's converted text is ~97k chars and ends in the H–L brands, so the product table is unreachable). cut at 'HVC Hot Cake G' (rendered at offset 0 last run; not today)"
+ },
+ {
+  "id": "Foundation|The Tabernacle",
+  "store": "neptune",
+  "url": "https://www.neptunecigar.com/cigar/the-tabernacle",
+  "fetched": "2026-12-01",
+  "vitolas": [],
+  "notes": "fetch failed: navigation only (line page truncated inside the brand mega-menu; the fetcher's converted text is ~97k chars and ends in the H–L brands, so the product table is unreachable). cut at 'H. Upmann The Banker Daytrader'"
+ },
+ {
+  "id": "Davidoff|Millennium",
+  "store": "neptune",
+  "url": "https://www.neptunecigar.com/cigar/davidoff-millennium-blend-series",
+  "fetched": "2026-12-01",
+  "vitolas": [],
+  "notes": "fetch failed: navigation only (line page truncated inside the brand mega-menu; the fetcher's converted text is ~97k chars and ends in the H–L brands, so the product table is unreachable). cut at 'Gurkha'"
+ },
+ {
+  "id": "AJ Fernandez|New World Dorado",
+  "store": "neptune",
+  "url": "https://www.neptunecigar.com/cigar/new-world-dorado",
+  "fetched": "2026-12-01",
+  "vitolas": [],
+  "notes": "fetch failed: navigation only (line page truncated inside the brand mega-menu; the fetcher's converted text is ~97k chars and ends in the H–L brands, so the product table is unreachable). cut at 'Gurkha Tyson 2.0 Undisputed Habano'; page metadata shows a single product price 10.35 USD / instock, not attributable to a vitola — not recorded"
+ },
+ {
+  "id": "Padrón|1964 Anniversary Series",
+  "store": "neptune",
+  "url": "https://www.neptunecigar.com/cigar/padron-1964-anniversary",
+  "fetched": "2026-12-01",
+  "vitolas": [],
+  "notes": "fetch failed: navigation only (line page truncated inside the brand mega-menu; the fetcher's converted text is ~97k chars and ends in the H–L brands, so the product table is unreachable). cut at 'Hoyo de Monterrey Shade'"
+ },
+ {
+  "id": "Arturo Fuente|Hemingway",
+  "store": "neptune",
+  "url": "https://www.neptunecigar.com/cigar/arturo-fuente-hemingway",
+  "fetched": "2026-12-01",
+  "vitolas": [],
+  "notes": "fetch failed: navigation only (line page truncated inside the brand mega-menu; the fetcher's converted text is ~97k chars and ends in the H–L brands, so the product table is unreachable). cut at 'Hiram & Solomon' (rendered at offset 0 last run; not today)"
+ },
+ {
+  "id": "Gurkha|Prize Fighter",
+  "store": "neptune",
+  "url": "https://www.neptunecigar.com/cigar/gurkha-prize-fighter",
+  "fetched": "2026-12-01",
+  "vitolas": [],
+  "notes": "fetch failed: navigation only (line page truncated inside the brand mega-menu; the fetcher's converted text is ~97k chars and ends in the H–L brands, so the product table is unreachable). cut at 'Fratello Arlequin'"
+ },
+ {
+  "id": "Davidoff|Signature",
+  "store": "neptune",
+  "url": "https://www.neptunecigar.com/cigar/davidoff-signature-series",
+  "fetched": "2026-12-01",
+  "vitolas": [],
+  "notes": "fetch failed: navigation only (line page truncated inside the brand mega-menu; the fetcher's converted text is ~97k chars and ends in the H–L brands, so the product table is unreachable). cut at 'Herrera Esteli Habano'"
+ },
+ {
+  "id": "Davidoff|Aniversario",
+  "store": "neptune",
+  "url": "https://www.neptunecigar.com/cigar/davidoff-aniversario-series",
+  "fetched": "2026-12-01",
+  "vitolas": [],
+  "notes": "fetch failed: navigation only (line page truncated inside the brand mega-menu; the fetcher's converted text is ~97k chars and ends in the H–L brands, so the product table is unreachable). cut at 'Herrera'"
+ },
+ {
+  "id": "My Father|Connecticut",
+  "store": "neptune",
+  "url": "https://www.neptunecigar.com/cigar/my-father-connecticut",
+  "fetched": "2026-12-01",
+  "vitolas": [],
+  "notes": "fetch failed: navigation only (line page truncated inside the brand mega-menu; the fetcher's converted text is ~97k chars and ends in the H–L brands, so the product table is unreachable). cut at 'Gurkha Cellar Reserve Limitada'"
+ },
+ {
+  "id": "Oliva|Serie V",
+  "store": "neptune",
+  "url": "https://www.neptunecigar.com/cigar/oliva-serie-v",
+  "fetched": "2026-12-01",
+  "vitolas": [],
+  "notes": "fetch failed: navigation only (line page truncated inside the brand mega-menu; the fetcher's converted text is ~97k chars and ends in the H–L brands, so the product table is unreachable). fetched at offset 38000 (worked last run); content ran from 'Casa Magna' to 'Hoyo La Amistad Black', still inside the menu"
+ },
+ {
+  "id": "Arturo Fuente|Fuente Opus X Oro Oscuro Perfexcion X",
+  "store": "neptune",
+  "url": "https://www.neptunecigar.com/cigar/arturo-fuente-opus-x",
+  "fetched": "2026-12-01",
+  "vitolas": [],
+  "notes": "fetch failed: navigation only (line page truncated inside the brand mega-menu; the fetcher's converted text is ~97k chars and ends in the H–L brands, so the product table is unreachable). shared OpusX line-page fetch; offsets 0, 60000 and 90000 all inside the brand menu (text ends at 'La Flor Dominicana Reserva Especial M'); the OXO sub-section was unreachable"
+ },
+ {
+  "id": "Arturo Fuente|Fuente OpusX",
+  "store": "neptune",
+  "url": "https://www.neptunecigar.com/cigar/arturo-fuente-opus-x",
+  "fetched": "2026-12-01",
+  "vitolas": [],
+  "notes": "fetch failed: navigation only (line page truncated inside the brand mega-menu; the fetcher's converted text is ~97k chars and ends in the H–L brands, so the product table is unreachable). offsets 0, 60000 and 90000 all inside the brand menu (text ends at 'La Flor Dominicana Reserva Especial M'; rendered at offset 0 last run, not today); page metadata shows a single product price 24.47 USD / instock (last run's Destino Super Belicoso price), not attributable — not recorded"
+ },
+ {
+  "id": "Dunbarton Tobacco & Trust|Mi Querida Triqui Traca",
+  "store": "neptune",
+  "url": "https://www.neptunecigar.com/cigar/mi-querida-triqui-traca",
+  "fetched": "2026-12-01",
+  "vitolas": [],
+  "notes": "fetch failed: navigation only (line page truncated inside the brand mega-menu; the fetcher's converted text is ~97k chars and ends in the H–L brands, so the product table is unreachable). cut at 'Gurkha Tyson 2.0 Undisputed Habano'; the only product link on the page containing 'triqui-traca' was the line page itself. Fallback per-vitola page https://www.neptunecigar.com/cigars/mi-querida-triqui-traca-552 returned a client error (404) — no prices"
+ },
+ {
+  "id": "Herrera Estelí|Brazilian Maduro",
+  "store": "neptune",
+  "url": "https://www.neptunecigar.com/cigar/herrera-esteli-brazilian-maduro",
+  "fetched": "2026-12-01",
+  "vitolas": [],
+  "notes": "fetch failed: navigation only (line page truncated inside the brand mega-menu; the fetcher's converted text is ~97k chars and ends in the H–L brands, so the product table is unreachable). cut at 'Gurkha Private Select Ron Abuelo'; page metadata shows a single product price 9.70 USD / instock, not attributable to a vitola — not recorded"
+ },
+ {
+  "id": "Oliva|Serie V Melanio",
+  "store": "neptune",
+  "url": "https://www.neptunecigar.com/cigar/oliva-serie-v-melanio",
+  "fetched": "2026-12-01",
+  "vitolas": [],
+  "notes": "fetch failed: navigation only (line page truncated inside the brand mega-menu; the fetcher's converted text is ~97k chars and ends in the H–L brands, so the product table is unreachable). fetched at offset 38000 (worked last run); still inside the menu, cut at 'Henry Clay'"
+ },
+ {
+  "id": "Tatuaje|Black Label",
+  "store": "neptune",
+  "url": "https://www.neptunecigar.com/cigar/tatuaje-black-label",
+  "fetched": "2026-12-01",
+  "vitolas": [],
+  "notes": "fetch failed: navigation only (line page truncated inside the brand mega-menu; the fetcher's converted text is ~97k chars and ends in the H–L brands, so the product table is unreachable). cut at 'Gurkha Cellar Reserve Platinum 12 Year'"
+ },
+ {
+  "id": "My Father|Blue",
+  "store": "neptune",
+  "url": "https://www.neptunecigar.com/cigar/my-father-blue",
+  "fetched": "2026-12-01",
+  "vitolas": [],
+  "notes": "fetch failed: navigation only (line page truncated inside the brand mega-menu; the fetcher's converted text is ~97k chars and ends in the H–L brands, so the product table is unreachable). cut at 'Gurkha Nicaragua Cask'; page metadata shows a single product price 8.15 USD / instock, not attributable to a vitola — not recorded"
+ },
+ {
+  "id": "Arturo Fuente|Añejo Reserva",
+  "store": "neptune",
+  "url": "https://www.neptunecigar.com/cigar/alfonso-anejo",
+  "fetched": "2026-12-01",
+  "vitolas": [],
+  "notes": "fetch failed: navigation only (line page truncated inside the brand mega-menu; the fetcher's converted text is ~97k chars and ends in the H–L brands, so the product table is unreachable). cut at 'H. Upmann 1844 Reserve'"
+ },
+ {
+  "id": "Padrón|1926 Serie Maduro",
+  "store": "neptune",
+  "url": "https://www.neptunecigar.com/cigar/padron-1926-maduro",
+  "fetched": "2026-12-01",
+  "vitolas": [],
+  "notes": "fetch failed: navigation only (line page truncated inside the brand mega-menu; the fetcher's converted text is ~97k chars and ends in the H–L brands, so the product table is unreachable). fetched at offset 38000 (worked last run); still inside the menu, cut at 'Henry Clay'"
+ }
+]

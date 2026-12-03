@@ -1,0 +1,1326 @@
+[
+ {
+  "id": "E.P. Carrillo|Encore",
+  "store": "holts",
+  "url": "https://www.holts.com/cigars/all-cigar-brands/e-p-carrillo-encore.html",
+  "fetched": "2026-12-01",
+  "vitolas": [
+   {
+    "vitola": "Majestic",
+    "size": "5.38 x 52",
+    "single": 14.15,
+    "fivePack": null,
+    "box": 253.95,
+    "count": 20,
+    "inStock": true
+   },
+   {
+    "vitola": "Celestial",
+    "size": "6.12 x 50",
+    "single": 14.4,
+    "fivePack": null,
+    "box": 258.95,
+    "count": 20,
+    "inStock": true
+   },
+   {
+    "vitola": "Valientes (Torpedo)",
+    "size": "6.12 x 52",
+    "single": 14.9,
+    "fivePack": null,
+    "box": 267.95,
+    "count": 20,
+    "inStock": true
+   }
+  ],
+  "notes": "Line page, 3 rows, Single + Box of 20 (no 5-pack column); Add on every single and box (generic 'presently out of stock' banner ignored). MSRP column (283/288/298) ignored, store Price column taken. Store sizes 5.375/6.125 recorded as 5.38/6.12. Triumph Trilogy sampler excluded. Prices unchanged vs 2026-11-01."
+ },
+ {
+  "id": "Foundation|Olmec",
+  "store": "holts",
+  "url": "https://www.holts.com/cigars/all-cigar-brands/olmec-maduro.html",
+  "fetched": "2026-12-01",
+  "vitolas": [
+   {
+    "vitola": "Robusto",
+    "size": "5 x 50",
+    "single": 15.42,
+    "fivePack": null,
+    "box": 166.54,
+    "count": 12,
+    "inStock": true
+   },
+   {
+    "vitola": "Corona Gorda",
+    "size": "5.5 x 48",
+    "single": 14.42,
+    "fivePack": null,
+    "box": 155.74,
+    "count": 12,
+    "inStock": true
+   },
+   {
+    "vitola": "Toro",
+    "size": "6 x 52",
+    "single": 16.44,
+    "fivePack": null,
+    "box": 177.55,
+    "count": 12,
+    "inStock": true
+   },
+   {
+    "vitola": "Grande",
+    "size": "6 x 60",
+    "single": 17.66,
+    "fivePack": null,
+    "box": 190.73,
+    "count": 12,
+    "inStock": true
+   }
+  ],
+  "notes": "Maduro page, 4 rows, Single + Box of 12, no 5-pack column. Every button Add this run (2026-11-01 had Corona Gorda, Toro and Grande on Notify); generic out-of-stock banner ignored. MSRP column ignored. Prices unchanged vs 2026-11-01."
+ },
+ {
+  "id": "Davidoff|Winston Churchill The Late Hour",
+  "store": "holts",
+  "url": "https://www.holts.com/cigars/all-cigar-brands/davidoff-winston-churchill-late-hour.html",
+  "fetched": "2026-12-01",
+  "vitolas": [
+   {
+    "vitola": "Robusto",
+    "size": "5 x 52",
+    "single": 27.2,
+    "fivePack": null,
+    "box": 544.0,
+    "count": 20,
+    "inStock": true
+   },
+   {
+    "vitola": "Toro",
+    "size": "6 x 54",
+    "single": 29.6,
+    "fivePack": null,
+    "box": 592.0,
+    "count": 20,
+    "inStock": true
+   },
+   {
+    "vitola": "Churchill",
+    "size": "7 x 48",
+    "single": 31.2,
+    "fivePack": null,
+    "box": 624.0,
+    "count": 20,
+    "inStock": true
+   }
+  ],
+  "notes": "Line page, 3 rows, Single + Box of 20, no pack column and no MSRP column; all Add buttons (generic out-of-stock banner ignored). Prices unchanged vs 2026-11-01."
+ },
+ {
+  "id": "My Father|Le Bijou 1922",
+  "store": "holts",
+  "url": "https://www.holts.com/cigars/all-cigar-brands/my-father-le-bijou-1922.html",
+  "fetched": "2026-12-01",
+  "vitolas": [
+   {
+    "vitola": "Petit Robusto",
+    "size": "4.5 x 50",
+    "single": 8.3,
+    "fivePack": 39.25,
+    "box": 148.95,
+    "count": 20,
+    "inStock": true
+   },
+   {
+    "vitola": "Grand Robusto",
+    "size": "5.62 x 55",
+    "single": 12.2,
+    "fivePack": 57.75,
+    "box": 218.95,
+    "count": 20,
+    "inStock": true
+   },
+   {
+    "vitola": "Toro",
+    "size": "6 x 52",
+    "single": 12.6,
+    "fivePack": 59.75,
+    "box": 225.95,
+    "count": 20,
+    "inStock": true
+   },
+   {
+    "vitola": "Torpedo Box Press",
+    "size": "6.12 x 52",
+    "single": 13.0,
+    "fivePack": 61.75,
+    "box": 233.95,
+    "count": 20,
+    "inStock": true
+   },
+   {
+    "vitola": "Churchill",
+    "size": "7 x 50",
+    "single": 13.5,
+    "fivePack": 64.0,
+    "box": 278.95,
+    "count": 23,
+    "inStock": true
+   }
+  ],
+  "notes": "Line page, 5 rows Single/5-Pack/Box; all 'To Cart Add' buttons. Churchill box of 23. Store sizes 5.625 x 55 and 6.125 x 52 recorded as 5.62 x 55 / 6.12 x 52. MSRP column ignored. Pepin Garcia All-Star sampler and other samplers excluded. Prices unchanged vs 2026-11-01."
+ },
+ {
+  "id": "My Father|The Judge",
+  "store": "holts",
+  "url": "https://www.holts.com/cigars/all-cigar-brands/my-father-the-judge.html",
+  "fetched": "2026-12-01",
+  "vitolas": [
+   {
+    "vitola": "Grand Robusto",
+    "size": "5 x 60",
+    "single": 13.6,
+    "fivePack": 64.5,
+    "box": 243.95,
+    "count": 20,
+    "inStock": true
+   },
+   {
+    "vitola": "Corona Gorda",
+    "size": "5.62 x 46",
+    "single": 11.9,
+    "fivePack": 56.5,
+    "box": 213.95,
+    "count": 20,
+    "inStock": true
+   },
+   {
+    "vitola": "Toro Fino",
+    "size": "6 x 52",
+    "single": 12.9,
+    "fivePack": 61.25,
+    "box": 231.95,
+    "count": 20,
+    "inStock": true
+   },
+   {
+    "vitola": "Toro",
+    "size": "6 x 56",
+    "single": 13.3,
+    "fivePack": 63.0,
+    "box": 238.95,
+    "count": 20,
+    "inStock": true
+   }
+  ],
+  "notes": "Line page, 4 rows Single/5-Pack/Box of 20; all Add buttons (generic out-of-stock banner ignored). Store 5.625 x 46 recorded as 5.62 x 46. MSRP column ignored. Samplers excluded. Prices unchanged vs 2026-11-01."
+ },
+ {
+  "id": "Ashton|VSG",
+  "store": "holts",
+  "url": "https://www.holts.com/cigars/all-cigar-brands/ashton-vsg.html",
+  "fetched": "2026-12-01",
+  "vitolas": [
+   {
+    "vitola": "Tres Mystique",
+    "size": "4.38 x 44",
+    "single": 15.0,
+    "fivePack": 71.25,
+    "box": 323.95,
+    "count": 24,
+    "inStock": true
+   },
+   {
+    "vitola": "Enchantment (Perfecto)",
+    "size": "4.38 x 60",
+    "single": 17.75,
+    "fivePack": 84.25,
+    "box": 350.95,
+    "count": 22,
+    "inStock": true
+   },
+   {
+    "vitola": "Pegasus",
+    "size": "5 x 54",
+    "single": 16.8,
+    "fivePack": 79.75,
+    "box": 301.95,
+    "count": 20,
+    "inStock": true
+   },
+   {
+    "vitola": "Belicoso #1",
+    "size": "5.25 x 52",
+    "single": 16.25,
+    "fivePack": 77.0,
+    "box": 350.95,
+    "count": 24,
+    "inStock": true
+   },
+   {
+    "vitola": "Robusto",
+    "size": "5.5 x 50",
+    "single": 16.0,
+    "fivePack": 76.0,
+    "box": 344.95,
+    "count": 24,
+    "inStock": true
+   },
+   {
+    "vitola": "Corona Gorda",
+    "size": "5.75 x 46",
+    "single": 15.75,
+    "fivePack": 74.75,
+    "box": 339.95,
+    "count": 24,
+    "inStock": true
+   },
+   {
+    "vitola": "Eclipse (Tube)",
+    "size": "6 x 52",
+    "single": 20.0,
+    "fivePack": 95.0,
+    "box": 431.95,
+    "count": 24,
+    "inStock": true
+   },
+   {
+    "vitola": "Wizard",
+    "size": "6 x 56",
+    "single": 19.0,
+    "fivePack": 90.25,
+    "box": 631.95,
+    "count": 37,
+    "inStock": true
+   },
+   {
+    "vitola": "Illusion",
+    "size": "6.5 x 44",
+    "single": 15.85,
+    "fivePack": 75.25,
+    "box": 341.95,
+    "count": 24,
+    "inStock": true
+   },
+   {
+    "vitola": "Torpedo",
+    "size": "6.5 x 55",
+    "single": 18.75,
+    "fivePack": 89.0,
+    "box": 404.95,
+    "count": 24,
+    "inStock": true
+   },
+   {
+    "vitola": "Sorcerer",
+    "size": "7 x 49",
+    "single": 17.25,
+    "fivePack": 81.75,
+    "box": 371.95,
+    "count": 24,
+    "inStock": true
+   },
+   {
+    "vitola": "Spellbound",
+    "size": "7.5 x 54",
+    "single": 19.85,
+    "fivePack": 94.25,
+    "box": 427.95,
+    "count": 24,
+    "inStock": true
+   }
+  ],
+  "notes": "Line page, all 12 vitolas Single/5-Pack/Box; every button Add except the Tres Mystique Box of 24 (Notify; its single and 5-pack are Add so inStock true). Wizard box of 37, Enchantment 22, Pegasus 20. Store 4.375 recorded as 4.38. MSRP column ignored. Samplers/assortments excluded. Prices unchanged vs 2026-11-01."
+ },
+ {
+  "id": "Drew Estate|Liga Privada No. 9",
+  "store": "holts",
+  "url": "https://www.holts.com/cigars/all-cigar-brands/liga-privada-9-by-drew-estate.html",
+  "fetched": "2026-12-01",
+  "vitolas": [
+   {
+    "vitola": "Coronets",
+    "size": "4 x 32",
+    "single": null,
+    "fivePack": 23.0,
+    "box": 109.3,
+    "count": 50,
+    "inStock": true,
+    "packCount": 10
+   },
+   {
+    "vitola": "Flying Pig",
+    "size": "4.12 x 60",
+    "single": 19.3,
+    "fivePack": null,
+    "box": 231.6,
+    "count": 12,
+    "inStock": true
+   },
+   {
+    "vitola": "Robusto",
+    "size": "5 x 54",
+    "single": 17.85,
+    "fivePack": 89.25,
+    "box": 407.0,
+    "count": 24,
+    "inStock": true
+   },
+   {
+    "vitola": "Corona Viva",
+    "size": "6 x 46",
+    "single": 16.85,
+    "fivePack": 84.25,
+    "box": 384.2,
+    "count": 24,
+    "inStock": true
+   },
+   {
+    "vitola": "Belicoso",
+    "size": "6 x 52",
+    "single": 19.85,
+    "fivePack": 99.25,
+    "box": 452.6,
+    "count": 24,
+    "inStock": true
+   },
+   {
+    "vitola": "Corona Doble",
+    "size": "7 x 54",
+    "single": 20.85,
+    "fivePack": 104.25,
+    "box": 475.4,
+    "count": 24,
+    "inStock": true
+   }
+  ],
+  "notes": "Robusto Box of 24 shows Notify (single and 5-pack Add, so inStock true). Line page, 8 products. Flying Pig single and box are Add this run (were Sold Out 2026-11-01). Coronets: Tin of 10 $23.00 recorded as pack (packCount 10) and Unit of 50 $109.30 as box. Store lists Corona Viva 6 x 48 -> recorded at catalog 6 x 46; Flying Pig 4.125 x 60 -> 4.12 x 60. Toro 6 x 52 ($18.85/$94.25/$429.80 box of 24) dropped as a same-size duplicate of Belicoso. MSRP column ignored. Sampler excluded. Prices unchanged vs 2026-11-01."
+ },
+ {
+  "id": "Drew Estate|Liga Privada T52",
+  "store": "holts",
+  "url": "https://www.holts.com/cigars/all-cigar-brands/liga-privada-t52-by-drew-estate.html",
+  "fetched": "2026-12-01",
+  "vitolas": [
+   {
+    "vitola": "Coronets",
+    "size": "4 x 32",
+    "single": null,
+    "fivePack": 23.0,
+    "box": 109.3,
+    "count": 50,
+    "inStock": true,
+    "packCount": 10
+   },
+   {
+    "vitola": "Flying Pig",
+    "size": "4.12 x 60",
+    "single": 19.3,
+    "fivePack": null,
+    "box": 231.6,
+    "count": 12,
+    "inStock": true
+   },
+   {
+    "vitola": "Robusto",
+    "size": "5 x 54",
+    "single": 17.85,
+    "fivePack": 89.25,
+    "box": 407.0,
+    "count": 24,
+    "inStock": true
+   },
+   {
+    "vitola": "Corona Viva",
+    "size": "6 x 46",
+    "single": 16.85,
+    "fivePack": 84.25,
+    "box": 384.2,
+    "count": 24,
+    "inStock": true
+   },
+   {
+    "vitola": "Belicoso",
+    "size": "6 x 52",
+    "single": 19.85,
+    "fivePack": 99.25,
+    "box": 452.6,
+    "count": 24,
+    "inStock": true
+   },
+   {
+    "vitola": "Corona Doble",
+    "size": "7 x 54",
+    "single": 20.85,
+    "fivePack": 104.25,
+    "box": 475.4,
+    "count": 24,
+    "inStock": true
+   }
+  ],
+  "notes": "Every button Add (same price grid as No. 9). Line page, 8 products. Flying Pig single and box are Add this run (were Sold Out 2026-11-01). Coronets: Tin of 10 $23.00 recorded as pack (packCount 10) and Unit of 50 $109.30 as box. Store lists Corona Viva 6 x 48 -> recorded at catalog 6 x 46; Flying Pig 4.125 x 60 -> 4.12 x 60. Toro 6 x 52 ($18.85/$94.25/$429.80 box of 24) dropped as a same-size duplicate of Belicoso. MSRP column ignored. Sampler excluded. Prices unchanged vs 2026-11-01."
+ },
+ {
+  "id": "Plasencia|Reserva Original",
+  "store": "holts",
+  "url": "https://www.holts.com/cigars/all-cigar-brands/plasencia-reserva-original.html",
+  "fetched": "2026-12-01",
+  "vitolas": [
+   {
+    "vitola": "Robusto",
+    "size": "4.75 x 52",
+    "single": 10.99,
+    "fivePack": null,
+    "box": 137.95,
+    "count": 14,
+    "inStock": true
+   },
+   {
+    "vitola": "Toro",
+    "size": "6 x 50",
+    "single": 12.99,
+    "fivePack": null,
+    "box": 162.95,
+    "count": 14,
+    "inStock": true
+   }
+  ],
+  "notes": "Line page, only Robusto and Toro, Single + Box of 14, no 5-pack column; all Add (generic out-of-stock banner ignored). CHANGE: Toro is now a Box of 14 at $162.95 and Add (2026-11-01 was Box of 10 $116.95, Notify); Toro single unchanged $12.99. Robusto unchanged. MSRP column ignored. Sampler excluded."
+ },
+ {
+  "id": "Dunbarton Tobacco & Trust|Mi Querida",
+  "store": "holts",
+  "url": "https://www.holts.com/cigars/all-cigar-brands/mi-querida.html",
+  "fetched": "2026-12-01",
+  "vitolas": [
+   {
+    "vitola": "Ancho Corto",
+    "size": "5 x 52",
+    "single": null,
+    "fivePack": null,
+    "box": 94.95,
+    "count": 20,
+    "inStock": false
+   },
+   {
+    "vitola": "Fino Largo",
+    "size": "6 x 46",
+    "single": null,
+    "fivePack": null,
+    "box": 94.95,
+    "count": 20,
+    "inStock": false
+   },
+   {
+    "vitola": "Ancho Largo",
+    "size": "6 x 52",
+    "single": null,
+    "fivePack": null,
+    "box": 104.95,
+    "count": 20,
+    "inStock": false
+   },
+   {
+    "vitola": "Muy Gordo Grande",
+    "size": "6 x 56",
+    "single": null,
+    "fivePack": null,
+    "box": 109.95,
+    "count": 20,
+    "inStock": false
+   }
+  ],
+  "notes": "clearance: still the sold-out closeout listing - 4 rows, Box of 20 prices only at roughly half MSRP (189/209/195/219), every row 'Sold Out' in the QTY column, no Add button, no single or 5-pack column. Store lists Fino Largo 6 x 48 (recorded at catalog 6 x 46); Muy Gordo Grande 6 x 56 kept at store size. Prices unchanged vs 2026-11-01."
+ },
+ {
+  "id": "Arturo Fuente|Don Carlos",
+  "store": "holts",
+  "url": "https://www.holts.com/cigars/all-cigar-brands/arturo-fuente-don-carlos.html",
+  "fetched": "2026-12-01",
+  "vitolas": [
+   {
+    "vitola": "Eye of the Bull",
+    "size": "3.5 x 55",
+    "single": 17.25,
+    "fivePack": null,
+    "box": 345.0,
+    "count": 20,
+    "inStock": false
+   },
+   {
+    "vitola": "Personal Reserve",
+    "size": "5 x 50",
+    "single": 25.0,
+    "fivePack": null,
+    "box": 500.0,
+    "count": 20,
+    "inStock": true
+   },
+   {
+    "vitola": "#4",
+    "size": "5.12 x 43",
+    "single": 11.55,
+    "fivePack": 54.75,
+    "box": 244.95,
+    "count": 25,
+    "inStock": true
+   },
+   {
+    "vitola": "Robusto",
+    "size": "5.25 x 50",
+    "single": 13.86,
+    "fivePack": 65.75,
+    "box": 293.95,
+    "count": 25,
+    "inStock": true
+   },
+   {
+    "vitola": "Eye of the Shark",
+    "size": "5.25 x 52",
+    "single": 25.0,
+    "fivePack": null,
+    "box": 500.0,
+    "count": 20,
+    "inStock": false
+   },
+   {
+    "vitola": "#3",
+    "size": "5.5 x 44",
+    "single": 12.54,
+    "fivePack": 59.5,
+    "box": 265.95,
+    "count": 25,
+    "inStock": true
+   },
+   {
+    "vitola": "Belicoso",
+    "size": "5.5 x 52",
+    "single": 15.35,
+    "fivePack": 72.75,
+    "box": 325.95,
+    "count": 25,
+    "inStock": true
+   },
+   {
+    "vitola": "Double Robusto",
+    "size": "5.75 x 52",
+    "single": 14.91,
+    "fivePack": 70.75,
+    "box": 315.95,
+    "count": 25,
+    "inStock": true
+   },
+   {
+    "vitola": "#2 (Pyramid)",
+    "size": "6 x 55",
+    "single": 18.26,
+    "fivePack": 86.5,
+    "box": 387.95,
+    "count": 25,
+    "inStock": true
+   },
+   {
+    "vitola": "Presidente",
+    "size": "6.5 x 50",
+    "single": 16.06,
+    "fivePack": 76.25,
+    "box": 340.95,
+    "count": 25,
+    "inStock": false
+   }
+  ],
+  "notes": "Line page, 10 rows. Eye of the Bull and Eye of the Shark Notify on single and box. Presidente now Notify on single, 5-pack and box (inStock false; was in stock 2026-11-01). All other rows Add. Personal Reserve (5 x 50) kept per line notes. Belicoso listed 5.375 x 52, recorded at catalog 5.5 x 52; #4 5.125 x 43 -> 5.12 x 43. Petite Lancero not listed. MSRP column ignored. 'Xtremely Rare' and 'Variety' samplers excluded. Prices unchanged vs 2026-11-01."
+ },
+ {
+  "id": "Foundation|The Tabernacle",
+  "store": "holts",
+  "url": "https://www.holts.com/cigars/all-cigar-brands/the-tabernacle.html",
+  "fetched": "2026-12-01",
+  "vitolas": [
+   {
+    "vitola": "Robusto",
+    "size": "5 x 50",
+    "single": 14.44,
+    "fivePack": null,
+    "box": 311.9,
+    "count": 24,
+    "inStock": true
+   },
+   {
+    "vitola": "Toro",
+    "size": "6 x 52",
+    "single": 15.58,
+    "fivePack": null,
+    "box": 336.53,
+    "count": 24,
+    "inStock": true
+   },
+   {
+    "vitola": "Doble Corona",
+    "size": "7 x 54",
+    "single": 16.12,
+    "fivePack": null,
+    "box": 348.19,
+    "count": 24,
+    "inStock": false
+   }
+  ],
+  "notes": "Broadleaf line page, 3 rows, Single + Box of 24, no 5-pack column. Robusto and Toro Add; Doble Corona Notify on both single and box. MSRP column ignored. Prices unchanged vs 2026-11-01."
+ },
+ {
+  "id": "Davidoff|Millennium",
+  "store": "holts",
+  "url": "https://www.holts.com/cigars/all-cigar-brands/davidoff-millennium-blend.html",
+  "fetched": "2026-12-01",
+  "vitolas": [
+   {
+    "vitola": "Short Robusto",
+    "size": "4.25 x 52",
+    "single": 26.4,
+    "fivePack": null,
+    "box": 528.0,
+    "count": 20,
+    "inStock": true
+   },
+   {
+    "vitola": "Petit Corona",
+    "size": "4.5 x 41",
+    "single": 19.7,
+    "fivePack": null,
+    "box": 492.5,
+    "count": 25,
+    "inStock": true
+   },
+   {
+    "vitola": "Robusto",
+    "size": "5.25 x 50",
+    "single": 30.7,
+    "fivePack": null,
+    "box": 767.5,
+    "count": 25,
+    "inStock": true
+   },
+   {
+    "vitola": "Toro",
+    "size": "6 x 50",
+    "single": 34.9,
+    "fivePack": null,
+    "box": 349.0,
+    "count": 10,
+    "inStock": true
+   },
+   {
+    "vitola": "Piramides",
+    "size": "6.12 x 52",
+    "single": 36.3,
+    "fivePack": null,
+    "box": 363.0,
+    "count": 10,
+    "inStock": true
+   }
+  ],
+  "notes": "Line page, 6 products, Single + Box only (no 4-pack and no MSRP column at Holt's); all Add (generic out-of-stock banner ignored). Robusto Tubos 5.25 x 50 ($31.50 / $630.00 box of 20) dropped - same size as the plain Robusto, only the plain row kept. No Churchill or Lonsdale. Assortments excluded. Prices unchanged vs 2026-11-01."
+ },
+ {
+  "id": "AJ Fernandez|New World Dorado",
+  "store": "holts",
+  "url": "https://www.holts.com/cigars/all-cigar-brands/new-world-dorado.html",
+  "fetched": "2026-12-01",
+  "vitolas": [
+   {
+    "vitola": "Robusto",
+    "size": "5.5 x 52",
+    "single": 11.5,
+    "fivePack": null,
+    "box": 97.99,
+    "count": 10,
+    "inStock": true
+   },
+   {
+    "vitola": "Gordito",
+    "size": "5.5 x 60",
+    "single": 13.2,
+    "fivePack": null,
+    "box": 117.95,
+    "count": 10,
+    "inStock": true
+   },
+   {
+    "vitola": "Toro",
+    "size": "6 x 54",
+    "single": 12.6,
+    "fivePack": null,
+    "box": 112.95,
+    "count": 10,
+    "inStock": true
+   },
+   {
+    "vitola": "Figurado",
+    "size": "6 x 56",
+    "single": 13.4,
+    "fivePack": null,
+    "box": 112.99,
+    "count": 10,
+    "inStock": true
+   }
+  ],
+  "notes": "Line page, 4 rows, Single + Box of 10, no 5-pack column; all Add (generic out-of-stock banner ignored). Store Price column taken (MSRP 115/126/132/134 ignored). CHANGES vs 2026-11-01: Robusto box $97.99 (was $102.95), Gordito box $117.95 (was $111.99); singles and Toro/Figurado unchanged. Corona appears only in a sampler (excluded)."
+ },
+ {
+  "id": "Padrón|1964 Anniversary Series",
+  "store": "holts",
+  "url": "https://www.holts.com/cigars/all-cigar-brands/padron-1964-anniversary.html",
+  "fetched": "2026-12-01",
+  "vitolas": [],
+  "notes": "fetch failed: page shows no prices - the fetcher received only a ~1.2-1.5k-character description block (shapes list, strength, wrapper, 'Customers Buying This Also Buy', 71-review header) with no price grid and no Add/Notify buttons, on three tries (offset 0, offset 15000, and a retry after the 15-min cache expired). The 2026-11-01 run rendered the full grid at this same URL, so the grid appears to have moved to client-side rendering or a trimmed response for this fetcher. A guessed .../padron-1964-anniversary-maduro.html returned a client error (404). No rows recorded; not carried forward."
+ },
+ {
+  "id": "Arturo Fuente|Hemingway",
+  "store": "holts",
+  "url": "https://www.holts.com/cigars/all-cigar-brands/arturo-fuente-hemingway.html",
+  "fetched": "2026-12-01",
+  "vitolas": [
+   {
+    "vitola": "Short Story",
+    "size": "4 x 49",
+    "single": 7.79,
+    "fivePack": 37.0,
+    "box": 174.95,
+    "count": 25,
+    "inStock": true
+   },
+   {
+    "vitola": "Between the Lines",
+    "size": "4.5 x 54",
+    "single": 20.45,
+    "fivePack": 102.25,
+    "box": 511.25,
+    "count": 25,
+    "inStock": true
+   },
+   {
+    "vitola": "Best Seller",
+    "size": "4.5 x 55",
+    "single": 9.12,
+    "fivePack": 43.25,
+    "box": 204.95,
+    "count": 25,
+    "inStock": true
+   },
+   {
+    "vitola": "Work of Art",
+    "size": "4.88 x 60",
+    "single": 12.27,
+    "fivePack": 58.25,
+    "box": 275.95,
+    "count": 25,
+    "inStock": true
+   },
+   {
+    "vitola": "Signature",
+    "size": "6 x 47",
+    "single": 11.55,
+    "fivePack": 54.75,
+    "box": 258.95,
+    "count": 25,
+    "inStock": true
+   },
+   {
+    "vitola": "Classic",
+    "size": "7 x 48",
+    "single": 12.6,
+    "fivePack": 59.75,
+    "box": 282.95,
+    "count": 25,
+    "inStock": true
+   },
+   {
+    "vitola": "Masterpiece",
+    "size": "9 x 52",
+    "single": 21.07,
+    "fivePack": 100.0,
+    "box": 188.95,
+    "count": 10,
+    "inStock": false
+   }
+  ],
+  "notes": "Natural (Cameroon) page only, 7 rows Single/5-Pack/Box; all Add except Masterpiece (Notify on single, 5-pack and box). Work of Art 4.875 x 60 recorded as 4.88 x 60. Maduro page not fetched. MSRP column ignored. Samplers excluded. Prices unchanged vs 2026-11-01."
+ },
+ {
+  "id": "Davidoff|Signature",
+  "store": "holts",
+  "url": "https://www.holts.com/cigars/all-cigar-brands/davidoff-signature.html",
+  "fetched": "2026-12-01",
+  "vitolas": [
+   {
+    "vitola": "#1000",
+    "size": "4.62 x 34",
+    "single": 15.4,
+    "fivePack": null,
+    "box": 385.0,
+    "count": 25,
+    "inStock": true
+   },
+   {
+    "vitola": "#2000",
+    "size": "5 x 43",
+    "single": 18.7,
+    "fivePack": null,
+    "box": 467.5,
+    "count": 25,
+    "inStock": true
+   },
+   {
+    "vitola": "#6000",
+    "size": "5 x 48",
+    "single": 24.8,
+    "fivePack": null,
+    "box": 620.0,
+    "count": 25,
+    "inStock": true
+   },
+   {
+    "vitola": "#2",
+    "size": "6 x 38",
+    "single": 24.8,
+    "fivePack": null,
+    "box": 620.0,
+    "count": 25,
+    "inStock": true
+   },
+   {
+    "vitola": "Toro",
+    "size": "6 x 54",
+    "single": 28.7,
+    "fivePack": null,
+    "box": 717.5,
+    "count": 25,
+    "inStock": true
+   }
+  ],
+  "notes": "Line page, 7 products, Single + Box only (no 4-pack and no MSRP column at Holt's); all Add (generic out-of-stock banner ignored). #2000 Tubos 5 x 43 ($19.40 / $388.00 box of 20) and #2 Tubos 6 x 38 ($25.70 / $514.00 box of 20) dropped - same size as the plain rows, only the plain rows kept. #1000 4.625 x 34 recorded as 4.62 x 34. Ambassadrice and Petit Corona not listed. Assortments excluded. Prices unchanged vs 2026-11-01."
+ },
+ {
+  "id": "Davidoff|Aniversario",
+  "store": "holts",
+  "url": "https://www.holts.com/cigars/all-cigar-brands/davidoff-aniversario.html",
+  "fetched": "2026-12-01",
+  "vitolas": [
+   {
+    "vitola": "Entreacto",
+    "size": "3.5 x 43",
+    "single": 14.4,
+    "fivePack": null,
+    "box": 288.0,
+    "count": 20,
+    "inStock": true
+   },
+   {
+    "vitola": "Special R",
+    "size": "4.88 x 50",
+    "single": 28.1,
+    "fivePack": null,
+    "box": 702.5,
+    "count": 25,
+    "inStock": true
+   },
+   {
+    "vitola": "Short Perfecto",
+    "size": "4.88 x 52",
+    "single": 24.5,
+    "fivePack": null,
+    "box": 612.5,
+    "count": 25,
+    "inStock": true
+   },
+   {
+    "vitola": "#3",
+    "size": "6 x 50",
+    "single": 34.9,
+    "fivePack": null,
+    "box": 349.0,
+    "count": 10,
+    "inStock": true
+   },
+   {
+    "vitola": "Special T (Torpedo)",
+    "size": "6 x 52",
+    "single": 32.9,
+    "fivePack": null,
+    "box": 658.0,
+    "count": 20,
+    "inStock": true
+   },
+   {
+    "vitola": "Double R",
+    "size": "7.5 x 50",
+    "single": 46.8,
+    "fivePack": null,
+    "box": 1170.0,
+    "count": 25,
+    "inStock": true
+   }
+  ],
+  "notes": "Line page, 8 products, Single + Box only (no 4-pack and no MSRP column); all Add (generic out-of-stock banner ignored). #3 Tubos 6 x 50 ($35.70 / $714.00 box of 20) and Special R Tubos 4.875 x 50 ($28.80 / $576.00 box of 20) dropped - same size as the plain rows, only the plain rows kept. #3 = catalog Toro 6 x 50. 4.875 recorded as 4.88. No Churchill listed. Assortments excluded. Prices unchanged vs 2026-11-01."
+ },
+ {
+  "id": "My Father|Connecticut",
+  "store": "holts",
+  "url": "https://www.holts.com/cigars/all-cigar-brands/my-father-connecticut.html",
+  "fetched": "2026-12-01",
+  "vitolas": [
+   {
+    "vitola": "Robusto",
+    "size": "5.25 x 52",
+    "single": 9.65,
+    "fivePack": 45.75,
+    "box": 172.95,
+    "count": 20,
+    "inStock": true
+   },
+   {
+    "vitola": "Corona Gorda",
+    "size": "5.62 x 46",
+    "single": 9.4,
+    "fivePack": 44.5,
+    "box": 168.95,
+    "count": 20,
+    "inStock": true
+   },
+   {
+    "vitola": "Toro",
+    "size": "6 x 54",
+    "single": 10.4,
+    "fivePack": 49.25,
+    "box": 186.95,
+    "count": 20,
+    "inStock": true
+   },
+   {
+    "vitola": "Toro Gordo",
+    "size": "6 x 60",
+    "single": 11.4,
+    "fivePack": 54.0,
+    "box": 204.95,
+    "count": 20,
+    "inStock": true
+   }
+  ],
+  "notes": "Line page, 4 rows Single/5-Pack/Box of 20; all Add (generic out-of-stock banner ignored). Store shows Corona Gorda as 6 x 48 and Toro as 6.5 x 54; recorded at catalog sizes 5.62 x 46 and 6 x 54 (same-named vitolas, as in prior runs). MSRP column ignored. Prices unchanged vs 2026-11-01."
+ },
+ {
+  "id": "Oliva|Serie V",
+  "store": "holts",
+  "url": "https://www.holts.com/cigars/all-cigar-brands/oliva-serie-v.html",
+  "fetched": "2026-12-01",
+  "vitolas": [
+   {
+    "vitola": "#4",
+    "size": "5 x 43",
+    "single": 9.94,
+    "fivePack": 47.0,
+    "box": 201.95,
+    "count": 24,
+    "inStock": true
+   },
+   {
+    "vitola": "Belicoso",
+    "size": "5 x 54",
+    "single": 12.65,
+    "fivePack": 60.0,
+    "box": 257.95,
+    "count": 24,
+    "inStock": true
+   },
+   {
+    "vitola": "Torpedo",
+    "size": "6 x 56",
+    "single": 15.09,
+    "fivePack": 71.5,
+    "box": 306.95,
+    "count": 24,
+    "inStock": true
+   },
+   {
+    "vitola": "Double Toro",
+    "size": "6 x 60",
+    "single": 15.65,
+    "fivePack": 74.25,
+    "box": 318.95,
+    "count": 24,
+    "inStock": true
+   },
+   {
+    "vitola": "Lancero",
+    "size": "7 x 38",
+    "single": 11.62,
+    "fivePack": 55.0,
+    "box": 287.99,
+    "count": 36,
+    "inStock": true
+   },
+   {
+    "vitola": "Churchill Extra",
+    "size": "7 x 52",
+    "single": 16.12,
+    "fivePack": 76.5,
+    "box": 327.95,
+    "count": 24,
+    "inStock": true
+   }
+  ],
+  "notes": "Line page, 9 products; all Add (generic out-of-stock banner ignored). Same-size duplicates dropped: Double Robusto 5 x 54 ($12.65/$60.00/$203.99 box of 24, sale) and Double Robusto Tubes 5 x 54 ($14.44 / $146.95 box of 12) in favour of Belicoso; Figurado 6 x 60 ($17.72/$84.00/$360.95) in favour of Double Toro. CHANGE: Double Toro box $318.95 (2026-11-01 sale price $245.99 ended). Lancero box $287.99 still a sale price. Melanio and samplers excluded. Other prices unchanged vs 2026-11-01."
+ },
+ {
+  "id": "Foundation|The Tabernacle Havana Seed CT No. 142",
+  "store": "holts",
+  "url": "https://www.holts.com/cigars/all-cigar-brands/the-tabernacle-havana-seed-ct-142.html",
+  "fetched": "2026-12-01",
+  "vitolas": [
+   {
+    "vitola": "Robusto",
+    "size": "5 x 50",
+    "single": 14.44,
+    "fivePack": null,
+    "box": 311.9,
+    "count": 24,
+    "inStock": true
+   },
+   {
+    "vitola": "Toro",
+    "size": "6 x 52",
+    "single": 15.58,
+    "fivePack": null,
+    "box": 336.53,
+    "count": 24,
+    "inStock": true
+   },
+   {
+    "vitola": "Doble Corona",
+    "size": "7 x 54",
+    "single": 16.12,
+    "fivePack": null,
+    "box": 348.19,
+    "count": 24,
+    "inStock": false
+   }
+  ],
+  "notes": "Havana Seed CT 142 page, 3 rows, Single + Box of 24, no 5-pack column. Robusto and Toro Add; Doble Corona Notify on both single and box (2026-11-01 its single was Add). Same price grid as the Broadleaf Tabernacle. MSRP column ignored. Prices unchanged vs 2026-11-01."
+ },
+ {
+  "id": "Oliva|Serie V Melanio",
+  "store": "holts",
+  "url": "https://www.holts.com/cigars/all-cigar-brands/oliva-serie-v-melanio.html",
+  "fetched": "2026-12-01",
+  "vitolas": [
+   {
+    "vitola": "Petite Corona",
+    "size": "4.5 x 46",
+    "single": 12.38,
+    "fivePack": 58.75,
+    "box": 104.95,
+    "count": 10,
+    "inStock": true
+   },
+   {
+    "vitola": "Robusto",
+    "size": "5 x 52",
+    "single": 15.14,
+    "fivePack": 71.75,
+    "box": 119.99,
+    "count": 10,
+    "inStock": true
+   },
+   {
+    "vitola": "Toro",
+    "size": "6 x 52",
+    "single": 19.26,
+    "fivePack": 91.25,
+    "box": 162.95,
+    "count": 10,
+    "inStock": true
+   },
+   {
+    "vitola": "Double Toro",
+    "size": "6 x 60",
+    "single": 22.01,
+    "fivePack": 104.5,
+    "box": 186.95,
+    "count": 10,
+    "inStock": true
+   },
+   {
+    "vitola": "Torpedo",
+    "size": "6.5 x 52",
+    "single": 20.41,
+    "fivePack": 96.75,
+    "box": 172.95,
+    "count": 10,
+    "inStock": true
+   },
+   {
+    "vitola": "Churchill",
+    "size": "7 x 50",
+    "single": 20.41,
+    "fivePack": 96.75,
+    "box": 161.99,
+    "count": 10,
+    "inStock": true
+   }
+  ],
+  "notes": "Line page, 7 products Single/5-Pack/Box of 10; all Add (generic out-of-stock banner ignored). Figurado 6.5 x 52 ($22.01/$104.50/$186.95) dropped as a same-size duplicate of Torpedo. CHANGE: Double Toro box $186.95 (2026-11-01 sale price $174.99 ended). Robusto $119.99 and Churchill $161.99 boxes still sale-priced. MSRP column ignored. Samplers excluded. Other prices unchanged vs 2026-11-01."
+ },
+ {
+  "id": "Tatuaje|Black Label",
+  "store": "holts",
+  "url": "https://www.holts.com/cigars/all-cigar-brands/tatuaje-black.html",
+  "fetched": "2026-12-01",
+  "vitolas": [
+   {
+    "vitola": "Petit Robusto",
+    "size": "4 x 50",
+    "single": 8.75,
+    "fivePack": 41.5,
+    "box": 156.95,
+    "count": 20,
+    "inStock": false
+   },
+   {
+    "vitola": "Corona Gorda",
+    "size": "5.62 x 46",
+    "single": 10.5,
+    "fivePack": 49.75,
+    "box": 188.95,
+    "count": 20,
+    "inStock": true
+   },
+   {
+    "vitola": "Gran Toro",
+    "size": "6.5 x 52",
+    "single": 12.0,
+    "fivePack": 57.0,
+    "box": 215.95,
+    "count": 20,
+    "inStock": true
+   }
+  ],
+  "notes": "Line page, 3 rows Single/5-Pack/Box of 20. Corona Gorda and Gran Toro Add everywhere; Petit Robusto now Notify on single, 5-pack and box (inStock false; 2026-11-01 single was Add). No Petit Lancero or Private Reserve rows. Store 5.625 x 46 recorded as 5.62 x 46. MSRP column ignored. Samplers excluded. Prices unchanged vs 2026-11-01."
+ },
+ {
+  "id": "My Father|Blue",
+  "store": "holts",
+  "url": "https://www.holts.com/cigars/all-cigar-brands/my-father-blue.html",
+  "fetched": "2026-12-01",
+  "vitolas": [
+   {
+    "vitola": "Petit Robusto",
+    "size": "4.5 x 50",
+    "single": 9.1,
+    "fivePack": 43.0,
+    "box": 162.95,
+    "count": 20,
+    "inStock": true
+   },
+   {
+    "vitola": "Robusto",
+    "size": "5.25 x 52",
+    "single": 10.6,
+    "fivePack": 50.25,
+    "box": 189.95,
+    "count": 20,
+    "inStock": true
+   },
+   {
+    "vitola": "Toro",
+    "size": "6 x 54",
+    "single": 12.1,
+    "fivePack": 57.25,
+    "box": 216.95,
+    "count": 20,
+    "inStock": true
+   },
+   {
+    "vitola": "Toro Gordo",
+    "size": "6 x 60",
+    "single": 13.1,
+    "fivePack": 62.0,
+    "box": 234.95,
+    "count": 20,
+    "inStock": true
+   }
+  ],
+  "notes": "Line page, 4 rows Single/5-Pack/Box of 20; all Add (generic out-of-stock banner ignored). MSRP column ignored. Samplers excluded. Prices unchanged vs 2026-11-01."
+ },
+ {
+  "id": "Padrón|1926 Serie Maduro",
+  "store": "holts",
+  "url": "https://www.holts.com/cigars/all-cigar-brands/padron-1926-series.html",
+  "fetched": "2026-12-01",
+  "vitolas": [
+   {
+    "vitola": "#35 Maduro",
+    "size": "4 x 48",
+    "single": 16.35,
+    "fivePack": 81.75,
+    "box": 392.4,
+    "count": 24,
+    "inStock": true
+   },
+   {
+    "vitola": "#6 Maduro",
+    "size": "4.75 x 50",
+    "single": 18.45,
+    "fivePack": 92.25,
+    "box": 442.8,
+    "count": 24,
+    "inStock": true
+   },
+   {
+    "vitola": "#9 Maduro",
+    "size": "5.25 x 56",
+    "single": 24.5,
+    "fivePack": 122.5,
+    "box": 588.0,
+    "count": 24,
+    "inStock": true
+   },
+   {
+    "vitola": "#47 Maduro",
+    "size": "5.5 x 50",
+    "single": 20.45,
+    "fivePack": 102.25,
+    "box": 490.8,
+    "count": 24,
+    "inStock": true
+   },
+   {
+    "vitola": "#2 Maduro (Torpedo)",
+    "size": "5.5 x 52",
+    "single": 22.45,
+    "fivePack": 112.25,
+    "box": 538.8,
+    "count": 24,
+    "inStock": true
+   },
+   {
+    "vitola": "#48 Maduro",
+    "size": "5.5 x 60",
+    "single": 26.95,
+    "fivePack": 134.75,
+    "box": 269.5,
+    "count": 10,
+    "inStock": true
+   },
+   {
+    "vitola": "#1 Maduro",
+    "size": "6.75 x 54",
+    "single": 26.5,
+    "fivePack": 132.5,
+    "box": 636.0,
+    "count": 24,
+    "inStock": true
+   }
+  ],
+  "notes": "One page covers Natural and Maduro at identical prices; Maduro rows recorded once per vitola (7). Every button Add on both wrappers (generic out-of-stock banner ignored; 2026-11-01 Natural #1 5-pack/box were Notify). No MSRP column shown this fetch. #47 at store/catalog 5.5 x 50. #48 box of 10. Samplers excluded. Prices unchanged vs 2026-11-01."
+ }
+]
