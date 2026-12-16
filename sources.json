@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updated": "2026-12-01",
+ "updated": "2026-12-15",
  "stores": {
   "holts": {
    "name": "Holt's",
@@ -18534,6 +18534,14 @@
     "mikes": null
    },
    "notes": "2026-11-01: single-vitola catalog line that duplicates the Perfecxion X of Arturo Fuente|OpusX Oro Oscuro; priced from the same pages (Neptune OXO sub-section of the OpusX page; Smoke Inn's OXO page listed only the Perfection No. 4 this run). Holt's and Mike's don't carry OXO. 2026-12-01: Neptune line page unreadable (navigation only): the fetcher's converted text caps at ~97k chars and the A–Z brand mega-menu alone exceeds it, so no offset reaches the product table — including the 9 lines that rendered on 2026-11-01. Neptune rows carried forward unverified from the 2026-11-01 index (tools/quotes-2026-12-01-carried.json)."
+  },
+  {
+   "id": "Drew Estate|Deadwood Sweet Jane Dia De Los Muertos 2026",
+   "pages": {
+    "mikes": "https://mikescigars.com/deadwood-by-drew-estate-sweet-jane-dia-de-los-muertos-toro",
+    "neptune": "https://www.neptunecigar.com/cigars/deadwood-sweet-jane-dia-de-los-muertos-toro-box-pressed-2026-6--50"
+   },
+   "notes": null
   }
  ]
 }

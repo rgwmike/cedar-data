@@ -1,24 +1,24 @@
 {
  "schema": 1,
- "generated": "2026-12-01",
+ "generated": "2026-12-15",
  "files": {
   "catalog.json": {
-   "version": 10,
-   "sha256": "46ac130b37888a3ee58477a239f7672e1314a2241a78ca53ae985f6f84ac34c3",
-   "bytes": 1434193,
-   "generated": "2026-10-19"
+   "version": 11,
+   "sha256": "c02977fbcf76c7a3ede5c6f2f5793cacf9f5c6cecb8635bf4c6bed85c019d8be",
+   "bytes": 1521168,
+   "generated": "2026-12-15"
   },
   "sources.json": {
-   "version": 11,
-   "sha256": "198aba9829195aad2853ddced713dd254295520975eb8539f003b30e62b41669",
-   "bytes": 503610,
-   "generated": "2026-12-01"
+   "version": 12,
+   "sha256": "205bfe4141d572bf6cce281d1c219d8577a66a0f3d12a1e605d6901b43f965b3",
+   "bytes": 503944,
+   "generated": "2026-12-15"
   },
   "wanted.json": {
-   "version": 8,
-   "sha256": "aa57e13cccd2e96801bfdcf760c56940f2b39b3b1fc08fdcb41fbbc73651171d",
-   "bytes": 1269,
-   "generated": "2026-10-19"
+   "version": 9,
+   "sha256": "8f35c7046d579ee5b1e65cba1e8c6732a7e24f48d2fc4d05243304271ce22247",
+   "bytes": 1713,
+   "generated": "2026-12-15"
   },
   "prices.json": {
    "version": 13,

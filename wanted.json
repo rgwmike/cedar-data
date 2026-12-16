@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updated": "2026-10-19",
+ "updated": "2026-12-15",
  "note": "Lines the monthly price task keeps fresh. Grows from the data inbox (open 'wanted:' issues on this repository) each month.",
  "lines": [
   "E.P. Carrillo|Encore",
@@ -36,6 +36,18 @@
   "My Father|Blue",
   "Arturo Fuente|Añejo Reserva",
   "My Father|No. 1 / Classic",
-  "Padrón|1926 Serie Maduro"
+  "Padrón|1926 Serie Maduro",
+  "Drew Estate|Deadwood Sweet Jane Dia De Los Muertos 2026",
+  "Arturo Fuente|Anejo",
+  "Buffalo Trace|Toro",
+  "Cavalier Genève|10th Anniversary",
+  "Drew Estate|Deadwood Leather Rose",
+  "Drew Estate|Liga Privada Único Serie",
+  "Dunbarton Tobacco & Trust|Sin Compromiso",
+  "Dunbarton Tobacco & Trust|Sobremesa Brûlée",
+  "Kristoff|Corojo Limitada",
+  "Padrón|Series 2000 Maduro",
+  "Perdomo|20th Anniversary Maduro",
+  "Quesada|1974"
  ]
 }
