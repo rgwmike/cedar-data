@@ -30769,11 +30769,11 @@
  {
   "brand": "Ashton",
   "line": "Imperial",
-  "origin": "",
-  "wrapper": "",
-  "binder": "",
-  "filler": "",
-  "strength": "",
+  "origin": "Dominican Republic",
+  "wrapper": "Connecticut-Shade",
+  "binder": "Dominican Republic",
+  "filler": "Dominican Republic",
+  "strength": "Mild",
   "priceLow": 0,
   "priceHigh": 0,
   "vitolas": [
@@ -31154,11 +31154,11 @@
  {
   "brand": "Baccarat",
   "line": "Panetela",
-  "origin": "",
-  "wrapper": "",
-  "binder": "",
-  "filler": "",
-  "strength": "",
+  "origin": "Honduras",
+  "wrapper": "Honduras",
+  "binder": "Honduras",
+  "filler": "Honduras",
+  "strength": "Mild",
   "priceLow": 0,
   "priceHigh": 0,
   "vitolas": [
@@ -39397,11 +39397,11 @@
  {
   "brand": "Asylum",
   "line": "13 Eighty",
-  "origin": "",
+  "origin": "Honduras",
   "wrapper": "",
   "binder": "",
   "filler": "",
-  "strength": "",
+  "strength": "Full",
   "priceLow": 0,
   "priceHigh": 0,
   "vitolas": [
@@ -39636,11 +39636,11 @@
  {
   "brand": "Asylum",
   "line": "13 Seventy",
-  "origin": "",
+  "origin": "Honduras",
   "wrapper": "",
   "binder": "",
   "filler": "",
-  "strength": "",
+  "strength": "Mild",
   "priceLow": 0,
   "priceHigh": 0,
   "vitolas": [
@@ -42286,11 +42286,11 @@
  {
   "brand": "Camacho",
   "line": "Machitos",
-  "origin": "",
+  "origin": "Honduras",
   "wrapper": "",
   "binder": "",
   "filler": "",
-  "strength": "",
+  "strength": "Medium",
   "priceLow": 0,
   "priceHigh": 0,
   "vitolas": [
@@ -43035,11 +43035,11 @@
  {
   "brand": "Casa Carrillo",
   "line": "Battleborn Warrior",
-  "origin": "",
-  "wrapper": "",
-  "binder": "",
-  "filler": "",
-  "strength": "",
+  "origin": "Dominican Republic",
+  "wrapper": "USA Connecticut Broadleaf",
+  "binder": "Mexican San Andres",
+  "filler": "Nicaragua",
+  "strength": "Full",
   "priceLow": 0,
   "priceHigh": 0,
   "vitolas": [

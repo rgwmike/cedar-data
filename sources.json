@@ -829,7 +829,8 @@
    "id": "AVO|Syncro",
    "pages": {
     "mikes": "https://mikescigars.com/brands/avo-syncro-ritmo",
-    "holts": "https://www.holts.com/cigars/all-cigar-brands/avo-syncro.html"
+    "holts": "https://www.holts.com/cigars/all-cigar-brands/avo-syncro.html",
+    "neptune": "https://www.neptunecigar.com/cigars/avo-syncro-caribe-toro"
    },
    "notes": null
   },
@@ -2379,7 +2380,8 @@
   {
    "id": "Ashton|Imperial",
    "pages": {
-    "holts": "https://www.holts.com/cigars/staff-picks/ashton.html"
+    "holts": "https://www.holts.com/cigars/staff-picks/ashton.html",
+    "mikes": "https://mikescigars.com/ashton-imperial-tube"
    },
    "notes": null
   },
@@ -3915,7 +3917,8 @@
   {
    "id": "Camacho|Machitos",
    "pages": {
-    "mikes": "https://mikescigars.com/camacho-corojo-gordo"
+    "mikes": "https://mikescigars.com/camacho-corojo-gordo",
+    "neptune": "https://www.neptunecigar.com/cigars/camacho-connecticut-machitos"
    },
    "notes": null
   },
@@ -4052,7 +4055,8 @@
   {
    "id": "Casa Carrillo|Battleborn Warrior",
    "pages": {
-    "mikes": "https://mikescigars.com/brands/ep-carrillo-limited-edition"
+    "mikes": "https://mikescigars.com/brands/ep-carrillo-limited-edition",
+    "neptune": "https://www.neptunecigar.com/cigar/casa-carrillo-battleborn-warrior-2025"
    },
    "notes": null
   },
@@ -4404,14 +4408,16 @@
   {
    "id": "Cigars|Giant",
    "pages": {
-    "neptune": "https://www.neptunecigar.com/cigar/giant"
+    "neptune": "https://www.neptunecigar.com/cigar/giant",
+    "holts": "https://www.holts.com/cigars/giant-cigars.html"
    },
    "notes": null
   },
   {
    "id": "Cigars|Long",
    "pages": {
-    "neptune": "https://www.neptunecigar.com/cigar/long-panatela"
+    "neptune": "https://www.neptunecigar.com/cigar/long-panatela",
+    "holts": "https://www.holts.com/cigars/long-cigars.html"
    },
    "notes": null
   },
@@ -4425,7 +4431,8 @@
   {
    "id": "Cigars|Small",
    "pages": {
-    "neptune": "https://www.neptunecigar.com/cigar/small-panatela"
+    "neptune": "https://www.neptunecigar.com/cigar/small-panatela",
+    "holts": "https://www.holts.com/cigars/small-cigars.html"
    },
    "notes": null
   },
@@ -18567,6 +18574,28 @@
    "id": "Arturo Fuente|Fuente Opus X Lost City",
    "pages": {
     "holts": "https://www.holts.com/cigars/all-cigar-brands/fuente-fuente-opus-x-lost-city.html"
+   },
+   "notes": null
+  },
+  {
+   "id": "Asylum|13 Eighty",
+   "pages": {
+    "neptune": "https://www.neptunecigar.com/cigars/asylum-13-corojo-eighty"
+   },
+   "notes": null
+  },
+  {
+   "id": "Asylum|13 Seventy",
+   "pages": {
+    "neptune": "https://www.neptunecigar.com/cigars/asylum-13-connecticut-seventy"
+   },
+   "notes": null
+  },
+  {
+   "id": "Baccarat|Panetela",
+   "pages": {
+    "mikes": "https://mikescigars.com/baccarat-panetela",
+    "neptune": "https://www.neptunecigar.com/cigars/baccarat-panetela"
    },
    "notes": null
   }

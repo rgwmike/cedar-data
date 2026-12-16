@@ -3,15 +3,15 @@
  "generated": "2026-12-15",
  "files": {
   "catalog.json": {
-   "version": 12,
-   "sha256": "beb0fb66e54ae6a4400e118323f322548c1408367f7f16811e53ef8b1fceb6f8",
-   "bytes": 1521854,
+   "version": 13,
+   "sha256": "34246122b229d915e3cf594584a558ef14b5351a8e143aec420c31fa14c8fea8",
+   "bytes": 1522077,
    "generated": "2026-12-15"
   },
   "sources.json": {
-   "version": 13,
-   "sha256": "cdf400824fd91fe456f92a76cf2b3511396b0f71babb0182292f43b46b4794df",
-   "bytes": 504995,
+   "version": 14,
+   "sha256": "220be60f144220c2194cc417fc08a73d2c6c4847834ef4b71cb43d9e32ec3738",
+   "bytes": 506011,
    "generated": "2026-12-15"
   },
   "wanted.json": {
