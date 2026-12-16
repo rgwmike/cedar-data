@@ -3,9 +3,9 @@
  "generated": "2026-12-15",
  "files": {
   "catalog.json": {
-   "version": 13,
-   "sha256": "34246122b229d915e3cf594584a558ef14b5351a8e143aec420c31fa14c8fea8",
-   "bytes": 1522077,
+   "version": 14,
+   "sha256": "90f0c4edf66bb32f67a5eea7785bbd477de221081f767c15e293ba7b9daf0600",
+   "bytes": 1522362,
    "generated": "2026-12-15"
   },
   "sources.json": {

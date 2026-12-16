@@ -31167,7 +31167,8 @@
     "size": "6.12 x 32"
    }
   ],
-  "source": "mikes"
+  "source": "mikes",
+  "maker": "Davidoff Group"
  },
  {
   "brand": "Bauza",
@@ -39637,9 +39638,9 @@
   "brand": "Asylum",
   "line": "13 Seventy",
   "origin": "Honduras",
-  "wrapper": "",
-  "binder": "",
-  "filler": "",
+  "wrapper": "Ecuadorian Connecticut Shade",
+  "binder": "Honduras",
+  "filler": "Honduras",
   "strength": "Mild",
   "priceLow": 0,
   "priceHigh": 0,
@@ -39652,7 +39653,8 @@
   "source": "mikes",
   "aliases": [
    "Schizo 13 Seventy"
-  ]
+  ],
+  "maker": "CLE Cigar Company"
  },
  {
   "brand": "Asylum",
@@ -40474,7 +40476,8 @@
     "size": "6 x 54"
    }
   ],
-  "source": "mikes"
+  "source": "mikes",
+  "maker": "Davidoff Group"
  },
  {
   "brand": "AVO",
@@ -41193,7 +41196,7 @@
   "wrapper": "",
   "binder": "",
   "filler": "",
-  "strength": "",
+  "strength": "Full",
   "priceLow": 0,
   "priceHigh": 0,
   "vitolas": [
@@ -41676,7 +41679,7 @@
   "brand": "Blackstone",
   "line": "Blackstone",
   "origin": "USA",
-  "wrapper": "",
+  "wrapper": "Homogenized Wrapper",
   "binder": "",
   "filler": "",
   "strength": "",
@@ -42287,9 +42290,9 @@
   "brand": "Camacho",
   "line": "Machitos",
   "origin": "Honduras",
-  "wrapper": "",
-  "binder": "",
-  "filler": "",
+  "wrapper": "Ecuadorian Connecticut Shade",
+  "binder": "Honduras Corojo",
+  "filler": "Dominican Republic, Honduras",
   "strength": "Medium",
   "priceLow": 0,
   "priceHigh": 0,
@@ -42299,7 +42302,8 @@
     "size": "4 x 32"
    }
   ],
-  "source": "mikes"
+  "source": "mikes",
+  "maker": "Davidoff Group"
  },
  {
   "brand": "CAO",
@@ -43048,7 +43052,8 @@
     "size": "6 x 56"
    }
   ],
-  "source": "mikes"
+  "source": "mikes",
+  "maker": "EPC Cigar Co."
  },
  {
   "brand": "Casa Carrillo",
