@@ -26427,7 +26427,7 @@
   "vitolas": [
    {
     "name": "Robusto",
-    "size": "4.12 x 50"
+    "size": "5 x 50"
    },
    {
     "name": "Toro",
@@ -30328,8 +30328,8 @@
   "line": "H Upmann",
   "origin": "Nicaragua",
   "wrapper": "Ecuador Sumatra",
-  "binder": "",
-  "filler": "",
+  "binder": "Nicaragua",
+  "filler": "Dominican Republic, Nicaragua",
   "strength": "Medium-Full",
   "priceLow": 0,
   "priceHigh": 0,
@@ -30354,8 +30354,8 @@
   "line": "H Upmann Nicaragua Heritage",
   "origin": "Nicaragua",
   "wrapper": "Brazilian Mata Fina",
-  "binder": "",
-  "filler": "",
+  "binder": "Nicaragua",
+  "filler": "Nicaragua",
   "strength": "Medium-Full",
   "priceLow": 0,
   "priceHigh": 0,
@@ -30616,11 +30616,11 @@
  {
   "brand": "Arturo Fuente",
   "line": "Cubanitos",
-  "origin": "",
-  "wrapper": "",
-  "binder": "",
-  "filler": "",
-  "strength": "",
+  "origin": "Dominican Republic",
+  "wrapper": "Cameroon",
+  "binder": "Dominican Republic",
+  "filler": "Dominican Republic",
+  "strength": "Mild",
   "priceLow": 0,
   "priceHigh": 0,
   "vitolas": [
@@ -30629,7 +30629,8 @@
     "size": "4.5 x 32"
    }
   ],
-  "source": "mikes"
+  "source": "mikes",
+  "maker": "Tabacalera Fuente"
  },
  {
   "brand": "Arturo Fuente",
@@ -34285,6 +34286,10 @@
    {
     "name": "Toro",
     "size": "6.25 x 52"
+   },
+   {
+    "name": "Box Pressed Lancero",
+    "size": "7.5 x 50"
    }
   ],
   "source": "neptune",
@@ -35847,7 +35852,7 @@
   "origin": "Nicaragua",
   "wrapper": "Connecticut",
   "binder": "",
-  "filler": "",
+  "filler": "Nicaraguan and Honduran",
   "strength": "Mild-Medium",
   "priceLow": 0,
   "priceHigh": 0,
@@ -36533,8 +36538,8 @@
   "line": "Family Blend",
   "origin": "Honduras",
   "wrapper": "Honduran",
-  "binder": "",
-  "filler": "",
+  "binder": "Nicaraguan",
+  "filler": "Honduran and Nicaraguan",
   "strength": "Medium",
   "priceLow": 0,
   "priceHigh": 0,
@@ -36564,7 +36569,8 @@
     "size": "5.5 x 50"
    }
   ],
-  "source": "holts"
+  "source": "holts",
+  "maker": "Raices Cubanas Factory"
  },
  {
   "brand": "Alec Bradley",
@@ -36618,7 +36624,7 @@
   "origin": "Honduras",
   "wrapper": "Mixed",
   "binder": "",
-  "filler": "",
+  "filler": "Honduran and Panamanian",
   "strength": "Medium",
   "priceLow": 0,
   "priceHigh": 0,
@@ -37116,6 +37122,10 @@
     "size": "6 x 60"
    },
    {
+    "name": "Medius 6",
+    "size": "6 x 52"
+   },
+   {
     "name": "Toro",
     "size": "6 x 52"
    }
@@ -37217,7 +37227,7 @@
   "origin": "Dominican Republic",
   "wrapper": "Ecuador",
   "binder": "",
-  "filler": "",
+  "filler": "Dominican",
   "strength": "Mild-Medium",
   "priceLow": 0,
   "priceHigh": 0,
@@ -37293,7 +37303,7 @@
   "origin": "Dominican Republic",
   "wrapper": "Ecuadorian Connecticut Shade",
   "binder": "San Vicente",
-  "filler": "",
+  "filler": "Multi-Country Filler",
   "strength": "Medium",
   "priceLow": 0,
   "priceHigh": 0,
@@ -37359,8 +37369,8 @@
   "line": "Conundrum",
   "origin": "Dominican Republic",
   "wrapper": "Connecticut Broadleaf",
-  "binder": "",
-  "filler": "",
+  "binder": "Dominican",
+  "filler": "Dominican",
   "strength": "Medium",
   "priceLow": 0,
   "priceHigh": 0,
@@ -37480,7 +37490,7 @@
   "origin": "Dominican Republic",
   "wrapper": "Connecticut Shade",
   "binder": "",
-  "filler": "",
+  "filler": "All-Dominican Long-Fillers",
   "strength": "Mild",
   "priceLow": 0,
   "priceHigh": 0,
@@ -37539,7 +37549,7 @@
   "line": "Turf",
   "origin": "Dominican Republic",
   "wrapper": "San Andres",
-  "binder": "",
+  "binder": "Dominican",
   "filler": "",
   "strength": "Medium-Full",
   "priceLow": 0,
@@ -37570,7 +37580,7 @@
   "origin": "Dominican Republic",
   "wrapper": "Ecuador Habano",
   "binder": "",
-  "filler": "",
+  "filler": "Dominican and Nicaraguan Long-Filler Tobaccos",
   "strength": "Medium",
   "priceLow": 0,
   "priceHigh": 0,
@@ -37843,7 +37853,8 @@
     "size": "6.5 x 42"
    }
   ],
-  "source": "holts"
+  "source": "holts",
+  "maker": "Fuente factory"
  },
  {
   "brand": "Arturo Fuente",
@@ -37968,8 +37979,8 @@
   "line": "Don Carlos Edicion de Aniversario",
   "origin": "Dominican Republic",
   "wrapper": "Dominican",
-  "binder": "",
-  "filler": "",
+  "binder": "Dominican",
+  "filler": "Dominican",
   "strength": "Medium",
   "priceLow": 0,
   "priceHigh": 0,
@@ -37987,7 +37998,8 @@
     "size": "6.25 x 48"
    }
   ],
-  "source": "holts"
+  "source": "holts",
+  "maker": "Carlito Fuente"
  },
  {
   "brand": "Arturo Fuente",
@@ -38093,8 +38105,8 @@
   "line": "Fuente Opus X Lost City",
   "origin": "Dominican Republic",
   "wrapper": "Dominican",
-  "binder": "",
-  "filler": "",
+  "binder": "Dominican",
+  "filler": "Dominican",
   "strength": "Full",
   "priceLow": 0,
   "priceHigh": 0,
@@ -38124,11 +38136,11 @@
  {
   "brand": "Arturo Fuente",
   "line": "Fuente Opus X Oro Oscuro Perfexcion X",
-  "origin": "",
-  "wrapper": "",
+  "origin": "Dominican Republic",
+  "wrapper": "Oscuro",
   "binder": "",
   "filler": "",
-  "strength": "",
+  "strength": "Mild",
   "priceLow": 0,
   "priceHigh": 0,
   "vitolas": [
@@ -38140,7 +38152,8 @@
   "source": "holts",
   "aliases": [
    "Arturo Fuente Fuente Fuente Opus X Oro Oscuro Perfexcion X"
-  ]
+  ],
+  "maker": "Tabacalera A. Fuente y Cia"
  },
  {
   "brand": "Arturo Fuente",
@@ -38358,7 +38371,7 @@
   "wrapper": "",
   "binder": "",
   "filler": "",
-  "strength": "",
+  "strength": "Full",
   "priceLow": 0,
   "priceHigh": 0,
   "vitolas": [

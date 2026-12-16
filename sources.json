@@ -1453,7 +1453,8 @@
   {
    "id": "Alec Bradley|Family Blend",
    "pages": {
-    "holts": "https://www.holts.com/cigars/all-cigar-brands/alec-bradley-family-blend.html"
+    "holts": "https://www.holts.com/cigars/all-cigar-brands/alec-bradley-family-blend.html",
+    "neptune": "https://www.neptunecigar.com/cigars/alec-bradley-family-blend-the-lineage-770"
    },
    "notes": null
   },
@@ -1968,7 +1969,8 @@
   {
    "id": "Arturo Fuente|Cubanitos",
    "pages": {
-    "mikes": "https://mikescigars.com/brands/arturo-fuente"
+    "mikes": "https://mikescigars.com/brands/arturo-fuente",
+    "neptune": "https://www.neptunecigar.com/cigars/arturo-fuente-cubanitos"
    },
    "notes": null
   },
@@ -2085,14 +2087,16 @@
   {
    "id": "Arturo Fuente|Fuente OpusX Gold & Bullet",
    "pages": {
-    "neptune": "https://www.neptunecigar.com/cigar/fuente-fuente-opusx-gold-and-bullet"
+    "neptune": "https://www.neptunecigar.com/cigar/fuente-fuente-opusx-gold-and-bullet",
+    "mikes": "https://mikescigars.com/fuente-the-opusx-society-gold-bullet"
    },
    "notes": null
   },
   {
    "id": "Arturo Fuente|Fuente y Padrón Legends",
    "pages": {
-    "neptune": "https://www.neptunecigar.com/cigar/arturo-fuente-and-padron-legends"
+    "neptune": "https://www.neptunecigar.com/cigar/arturo-fuente-and-padron-legends",
+    "holts": "https://www.holts.com/cigars/all-cigar-brands/fuente-y-padron-legends.html"
    },
    "notes": null
   },
@@ -18540,6 +18544,29 @@
    "pages": {
     "mikes": "https://mikescigars.com/deadwood-by-drew-estate-sweet-jane-dia-de-los-muertos-toro",
     "neptune": "https://www.neptunecigar.com/cigars/deadwood-sweet-jane-dia-de-los-muertos-toro-box-pressed-2026-6--50"
+   },
+   "notes": null
+  },
+  {
+   "id": "AJ Fernandez|H Upmann",
+   "pages": {
+    "mikes": "https://mikescigars.com/brands/aj-fernandez-h-upmann",
+    "neptune": "https://www.neptunecigar.com/cigars/h-upmann-by-aj-fernandez-toro"
+   },
+   "notes": null
+  },
+  {
+   "id": "AJ Fernandez|H Upmann Nicaragua Heritage",
+   "pages": {
+    "mikes": "https://mikescigars.com/h-upmann-nicaragua-aj-fernandez-heritage-toro",
+    "neptune": "https://www.neptunecigar.com/cigars/h-upmann-nicaragua-aj-fernandez-heritage-toro"
+   },
+   "notes": null
+  },
+  {
+   "id": "Arturo Fuente|Fuente Opus X Lost City",
+   "pages": {
+    "holts": "https://www.holts.com/cigars/all-cigar-brands/fuente-fuente-opus-x-lost-city.html"
    },
    "notes": null
   }
